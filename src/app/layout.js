@@ -1,5 +1,6 @@
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
@@ -14,9 +15,15 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "Next.js",
-  description: "Sagar singh",
+  title: "Sagar.app",
+  description: "Next.js notes!",
+  icons: {
+    icon: "/heart.svg",       // 👈 put your favicon in public/ folder
+    shortcut: "/heart.svg",
+    apple: "/heart.svg",
+  },
 };
+
 
 export default function RootLayout({ children }) {
   return (

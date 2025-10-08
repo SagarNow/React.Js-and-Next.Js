@@ -1,1 +1,7 @@
 @import "tailwindcss";
+
+.sagar{
+
+    @apply border-2 hover:border-green-600 bg-transparent p-2;
+}
+

@@ -93,3 +93,5 @@ onTimeUpdate
 onVolumeChange
 
 ---
+# react componenet phases 
+<img src="https://miro.medium.com/1*b8CJnHPRZgbB9-pkLk10gQ.png" alt="" />

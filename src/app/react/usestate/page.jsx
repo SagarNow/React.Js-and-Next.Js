@@ -7,6 +7,8 @@ const page = () => {
 
     const increment = ()=>{
         setCount(count + 1)
+
+
     }
 
     const decrement = ()=>{
@@ -21,7 +23,7 @@ const page = () => {
 
 // -----------------------------------------------------------------
 
-const [text, setText] = useState("sagar")
+const [text, setText] = useState("")
 
 const onchange = (e)=>{
     setText(e.target.value)
@@ -51,12 +53,12 @@ return (
 </div> 
 {/* --------------------------------------------- */}
 <br />
-<div className='flex flex-col space-y-4 bg-white/10 p-4 rounded-xl'>
+<div className=' flex flex-col space-y-4 bg-white/10 p-4 rounded-xl '>
 
-        <input type="text" placeholder='type something ' className='border-2 bg-blue/10 p-2 rounded-xl'
+        <input type="text" placeholder='type something ' className='sagar border-2 bg-blue/10 p-2 rounded-xl'
         onChange={onchange}/>
      
-<h1>{text}</h1>
+<h1> you are typing:- {text}</h1>
 
 </div>
 </div>
